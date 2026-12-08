@@ -1,112 +1,159 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-    <title>Renhe Zhang</title>
-
-    <meta name="author" content="Renhe Zhang">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Renhe Zhang — Ph.D. student working on computer vision, foundation models for 3D vision, and 3D Gaussian Splatting.">
+    <meta name="author" content="Renhe Zhang">
+    <title>Renhe Zhang - Homepage</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic&display=swap">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
-
+    <link rel="stylesheet" href="stylesheet.css">
   </head>
 
   <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+    <header class="masthead">
+      <div class="masthead__inner-wrap">
+        <nav class="greedy-nav" aria-label="Site sections">
+          <ul class="visible-links">
+            <li class="masthead__menu-item masthead__menu-item--lg"><a href="#about-me">Homepage</a></li>
+            <li class="masthead__menu-item"><a href="#about-me">About Me</a></li>
+            <li class="masthead__menu-item"><a href="#research">Research</a></li>
+            <li class="masthead__menu-item"><a href="#publications">Publications</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-      <tr style="padding:0px">
-        <td style="padding:0px">
-            <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-                <tr style="padding:0px">
-                  <td style="padding:2.5%;width:63%;vertical-align:middle">
-                    <p class="name" style="text-align: center;">
-                      Renhe Zhang
-                    </p>
-                    <p>
-                      I am a Ph.D. student in Computer Science at <a href="https://www.ecnu.edu.cn/">East China Normal University</a>
-                      (ECNU), advised by
-                      <a href="https://faculty.ecnu.edu.cn/_s16/mlz2/main.psp">Prof. Lizhuang Ma</a>
-                      in the Digital Media &amp; Computer Vision Laboratory
-                      (<a href="https://dmcv-ecnu.github.io/">DMCV</a>).
-                      I am also co-supervised by <a href="https://tanxincs.github.io/">Prof. Xin Tan</a>.
-                    </p>
-                    <p>
-                      Prior to starting my Ph.D. studies, I completed my master’s degree under the supervision of
-                      <a href="https://faculty.ecnu.edu.cn/_s16/zq2_6410/main.psp">Prof. Qian Zhang</a> at ECNU.
-                    </p>
-                    <p style="text-align:center">
-                      <a href="mailto:stdcoutzrh@gmail.com">Email</a> &nbsp;/&nbsp;
-                      <a href="https://scholar.google.com/citations?user=EG15hO8AAAAJ&hl=zh-CN">Google Scholar</a> &nbsp;/&nbsp;
-                      <a href="https://github.com/stdcoutzrh/">Github</a>
-                    </p>
-                  </td>
-                  <td style="padding:2.5%;width:40%;max-width:40%">
-                    <img style="width:100%;max-width:100%;object-fit: cover; border-radius: 50%;" alt="profile photo" src="images/stdcoutzrh.jpeg" class="hoverZoomLink">
-                  </td>
-                </tr>
-              </tbody></table>
+    <div id="main" role="main">
+      <aside class="sidebar sticky">
+        <div class="profile_box">
+          <div class="author__avatar">
+            <img src="images/stdcoutzrh.jpeg" alt="Portrait of Renhe Zhang" fetchpriority="high">
+          </div>
+          <div class="author__content">
+            <h3 class="author__name">Renhe Zhang</h3>
+            <p class="author__bio">Ph.D. Student at East China Normal University</p>
+          </div>
+          <ul class="author__urls">
+            <li class="author__tagline">Computer Vision <span class="amp">&amp;</span> 3D Vision Researcher</li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+              Shanghai, China
+            </li>
+            <li>
+              <a href="mailto:stdcoutzrh@gmail.com">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                Email
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/stdcoutzrh/">
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+                Github
+              </a>
+            </li>
+            <li>
+              <a href="https://scholar.google.com/citations?user=EG15hO8AAAAJ&amp;hl=zh-CN">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg>
+                Google Scholar
+              </a>
+            </li>
+          </ul>
+        </div>
+      </aside>
 
-              <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-                <tr>
-                <td style="padding:20px;width:100%;vertical-align:middle">
-                  <h2>Research</h2>
-                  <ul style="margin:0;padding-left:1.5em;">
-                    <li>My research interests involve <strong>computer vision</strong> and <strong>deep learning</strong>.</li>
-                    <li>Currently, I focus on <strong>foundation models for 3D vision</strong>, including spatial reasoning, 3D reconstruction, and 3D Gaussian Splatting.</li>
-                    <li>Previously, I also worked on 2D image segmentation, especially for <strong>remote sensing images</strong>.</li>
-                  </ul>
-                </td>
-              </tr>
-            </tbody></table>
-            <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle">
-                <h2>Publications</h2>
-                <h3>3D Scene Understanding</h3>
-                <ul style="margin:0;padding-left:1.5em;">
-                <li style="margin:0 0 1em 0;">
-                <a href="https://stdcoutzrh.github.io/projects/s2gs/"><span class="papertitle">S2GS: Streaming Semantic Gaussian Splatting for Online Scene Understanding and Reconstruction.</span></a> <em>International Conference On Machine Learning (ICML, CCF-A)</em>, 2026.
-                <br>
-                <strong>Renhe Zhang</strong>, Yuyang Tan, Jingyu Gong, Zhizhong Zhang, Lizhuang Ma, Yuan Xie, Xin Tan.
-                </li>
-                </ul>
-                <h3 style="margin-top:1em;">Remote Sensing Image Segmentation</h3>
-                <ul style="margin:0;padding-left:1.5em;">
-                <li style="margin:0 0 1em 0;">
-                <a href="https://ieeexplore.ieee.org/abstract/document/10438484"><span class="papertitle">LSRFormer: Efficient Transformer Supply Convolutional Neural Networks With Global Information for Aerial Image Segmentation.</span></a> <em>IEEE Transactions on Geoscience and Remote Sensing (TGRS, CAS Q1 Top, JCR Q1, IF 8.2)</em>, 2024.
-                <br>
-                <strong>Renhe Zhang</strong>, Qian Zhang, Guixu Zhang.
-                </li>
-                <li style="margin:0 0 1em 0;">
-                <a href="https://ieeexplore.ieee.org/abstract/document/10221771"><span class="papertitle">DSAT-Net: Dual Spatial Attention Transformer for Building Extraction From Aerial Images.</span></a> <em>IEEE Geoscience and Remote Sensing Letters (GRSL, CAS Q2, JCR Q1, IF 5.1)</em>, 2023.
-                <br>
-                <strong>Renhe Zhang</strong>, Zhechun Wan, Qian Zhang, Guixu Zhang.
-                </li>
-                <li style="margin:0;">
-                <a href="https://ieeexplore.ieee.org/abstract/document/10108049"><span class="papertitle">SDSC-UNet: Dual Skip Connection ViT-Based U-Shaped Model for Building Extraction.</span></a> <em>IEEE Geoscience and Remote Sensing Letters (GRSL, CAS Q2, JCR Q1, IF 5.1)</em>, 2023.
-                <br>
-                <strong>Renhe Zhang</strong>, Qian Zhang, Guixu Zhang.
-                </li>
-                </ul>
-              </td>
-            </tr>
-            </tbody></table>
-            <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr>
-                <td style="padding:0px">
-                  <br>
-                  <p style="text-align:center;font-size:small;">
-                    This homepage's source code is from <a href="https://jonbarron.info/">Jon Barron's website</a>.
-                  </p>
-                </td>
-              </tr>
-            </tbody></table>
-        </td>
-      </tr>
+      <article class="page">
+        <section class="page__content">
+          <span class="anchor" id="about-me"></span>
+          <p>
+            I am a second-year Ph.D. student in Computer Science at
+            <a href="https://www.ecnu.edu.cn/">East China Normal University</a>
+            (ECNU), advised by
+            <a href="https://faculty.ecnu.edu.cn/_s16/mlz2/main.psp">Prof. Lizhuang Ma</a>
+            in the Digital Media <span class="amp">&amp;</span> Computer Vision Laboratory
+            (<a href="https://dmcv-ecnu.github.io/">DMCV</a>). I am also co-supervised by
+            <a href="https://tanxincs.github.io/">Prof. Xin Tan</a>.
+          </p>
+          <p>
+            Before starting my Ph.D., I completed my master’s degree under the supervision of
+            <a href="https://faculty.ecnu.edu.cn/_s16/zq2_6410/main.psp">Prof. Qian Zhang</a>
+            at ECNU.
+          </p>
 
-    </table>
+          <span class="anchor" id="research"></span>
+          <h1>🔬 Research</h1>
+          <p>My research interests involve <strong>computer vision</strong> and <strong>deep learning</strong>.</p>
+          <p>I currently focus on <strong>foundation models for 3D vision</strong>, including spatial reasoning, 3D reconstruction, and 3D Gaussian Splatting.</p>
+          <p>Previously, I also worked on 2D image segmentation, especially for <strong>remote sensing images</strong>.</p>
+
+          <span class="anchor" id="publications"></span>
+          <h1>📝 Publications</h1>
+
+          <h2>Recent Work</h2>
+          <div class="paper-box">
+            <div class="paper-box-image">
+              <div>
+                <div class="badge">AAAI 2027</div>
+                <a href="https://stdcoutzrh.github.io/projects/ustag/"><img src="projects/ustag/static/images/method.png" alt="Overview diagram of USTAG" loading="lazy"></a>
+              </div>
+            </div>
+            <div class="paper-box-text">
+              <p>
+                <a class="paper-title" href="https://stdcoutzrh.github.io/projects/ustag/"><strong>From Unified Scene Tokens to Adaptive Gaussians for Compact 3D Reconstruction and Understanding</strong></a><br>
+                <span class="me">Renhe Zhang</span>, Jiabao Xu, Jie Sun, Lizhuang Ma, Xin Tan<br>
+                <span class="venue">AAAI 2027</span><br>
+                <a href="https://arxiv.org/abs/2612.09495">arXiv</a> | <a href="https://stdcoutzrh.github.io/projects/ustag/">Project Page</a>
+              </p>
+              <p class="paper-description">USTAG consolidates cross-view observations into unified scene tokens and decodes adaptive Gaussians by regional complexity, matching or beating pixel-aligned joint methods on 3D reconstruction and scene understanding with about 7% of their Gaussians (9K vs. 131K).</p>
+            </div>
+          </div>
+
+          <div class="paper-box">
+            <div class="paper-box-image">
+              <div>
+                <div class="badge">ICML 2026</div>
+                <a href="https://stdcoutzrh.github.io/projects/s2gs/"><img src="projects/s2gs/static/images/main.png" alt="Overview diagram of S2GS" loading="lazy"></a>
+              </div>
+            </div>
+            <div class="paper-box-text">
+              <p>
+                <a class="paper-title" href="https://stdcoutzrh.github.io/projects/s2gs/"><strong>S2GS: Streaming Semantic Gaussian Splatting for Online Scene Understanding and Reconstruction</strong></a><br>
+                <span class="me">Renhe Zhang</span>, Yuyang Tan, Jingyu Gong, Zhizhong Zhang, Lizhuang Ma, Yuan Xie, Xin Tan<br>
+                <span class="venue">ICML 2026</span><br>
+                <a href="https://arxiv.org/abs/2603.14232">arXiv</a> | <a href="https://github.com/stdcoutzrh/S2GS">Code</a> | <a href="https://stdcoutzrh.github.io/projects/s2gs/">Project Page</a>
+              </p>
+              <p class="paper-description">A strictly causal framework for online scene understanding and reconstruction that incrementally updates geometry, appearance, and instance-level semantics from an uncalibrated image stream.</p>
+            </div>
+          </div>
+
+          <h2>Earlier Work</h2>
+          <ul class="paper-list">
+            <li>
+              <code>TGRS 2024</code>
+              <a href="https://ieeexplore.ieee.org/abstract/document/10438484"><strong>LSRFormer: Efficient Transformer Supply Convolutional Neural Networks With Global Information for Aerial Image Segmentation</strong></a><br>
+              <span class="me">Renhe Zhang</span>, Qian Zhang, Guixu Zhang.<br>
+              <em>IEEE Transactions on Geoscience and Remote Sensing</em> (CAS Q1 Top, JCR Q1)<br>
+              <a href="https://ieeexplore.ieee.org/abstract/document/10438484">Paper</a> | <a href="https://github.com/stdcoutzrh/ConvLSR-Net">Code</a>
+            </li>
+            <li>
+              <code>GRSL 2023</code>
+              <a href="https://ieeexplore.ieee.org/abstract/document/10221771"><strong>DSAT-Net: Dual Spatial Attention Transformer for Building Extraction From Aerial Images</strong></a><br>
+              <span class="me">Renhe Zhang</span>, Zhechun Wan, Qian Zhang, Guixu Zhang.<br>
+              <em>IEEE Geoscience and Remote Sensing Letters</em> (CAS Q2, JCR Q1)<br>
+              <a href="https://ieeexplore.ieee.org/abstract/document/10221771">Paper</a> | <a href="https://github.com/stdcoutzrh/BuildingExtraction">Code</a>
+            </li>
+            <li>
+              <code>GRSL 2023</code>
+              <a href="https://ieeexplore.ieee.org/abstract/document/10108049"><strong>SDSC-UNet: Dual Skip Connection ViT-Based U-Shaped Model for Building Extraction</strong></a><br>
+              <span class="me">Renhe Zhang</span>, Qian Zhang, Guixu Zhang.<br>
+              <em>IEEE Geoscience and Remote Sensing Letters</em> (CAS Q2, JCR Q1)<br>
+              <a href="https://ieeexplore.ieee.org/abstract/document/10108049">Paper</a> | <a href="https://github.com/stdcoutzrh/BuildingExtraction">Code</a>
+            </li>
+          </ul>
+        </section>
+
+        <footer class="page__footer">© 2026 Renhe Zhang</footer>
+      </article>
+    </div>
   </body>
-
 </html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+        content="USTAG: From Unified Scene Tokens to Adaptive Gaussians for Compact 3D Reconstruction and Understanding">
+  <meta name="keywords" content="USTAG, 3D Gaussian Splatting, feed-forward reconstruction, scene understanding">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>USTAG: From Unified Scene Tokens to Adaptive Gaussians for Compact 3D Reconstruction and Understanding</title>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-PYVRSFMDRL');
+  </script>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+
+<body>
+    <section class="hero">
+        <div class="hero-body">
+          <div class="container is-max-desktop">
+            <div class="columns is-centered">
+              <div class="column has-text-centered">
+                <h1 class="title is-1 publication-title">From Unified Scene Tokens to Adaptive Gaussians for Compact 3D Reconstruction and Understanding</h1>
+
+                <div class="is-size-4 has-text-weight-bold" style="color: #8B0000;">AAAI 2027</div>
+                <br>
+
+                <div class="is-size-5 publication-authors">
+                  <span class="author-block">
+                    <span>Renhe Zhang</span><sup>1</sup>,
+                  </span>
+                  <span class="author-block">
+                    <span>Jiabao Xu</span><sup>2</sup>,
+                  </span>
+                  <span class="author-block">
+                    <span>Jie Sun</span><sup>3</sup>,
+                  </span>
+                  <span class="author-block">
+                    <span>Lizhuang Ma</span><sup>1</sup>,
+                  </span>
+                  <span class="author-block">
+                    <span>Xin Tan</span><sup>1,*</sup>
+                  </span>
+                </div>
+
+                <div class="is-size-5 publication-authors">
+                  <span class="author-block"><sup>1</sup>School of Computer Science and Technology, East China Normal University, China</span><br>
+                  <span class="author-block"><sup>2</sup>Theory Lab, 2012 Labs, Huawei Technologies Co., Ltd., China</span><br>
+                  <span class="author-block"><sup>3</sup>Theory Lab, 2012 Labs, Huawei Technologies Co., Ltd., Hong Kong SAR, China</span><br>
+                  <span class="author-block"><sup>*</sup>Corresponding Author</span>
+                </div>
+
+                <div class="column has-text-centered">
+                  <div class="publication-links">
+                    <span class="link-block">
+                      <a href="https://arxiv.org/abs/2612.09495"
+                         class="external-link button is-normal is-rounded is-dark">
+                        <span class="icon">
+                            <i class="ai ai-arxiv"></i>
+                        </span>
+                        <span>arXiv</span>
+                      </a>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container is-max-desktop">
+          <!-- Abstract. -->
+          <div class="columns is-centered has-text-centered">
+            <div class="column is-four-fifths">
+              <h2 class="title is-3">Abstract</h2>
+              <div class="content has-text-justified">
+                <p>
+                  Existing feed-forward methods for joint 3D reconstruction and scene understanding face a fundamental trade-off between representation compactness and reconstruction accuracy: pixel-aligned predictions produce substantial cross-view Gaussian redundancy, while a small set of global queries imposes a fixed-capacity bottleneck that limits local detail and geometric fidelity. To address this trade-off, we propose USTAG, a feed-forward framework that maps <strong>U</strong>nified <strong>S</strong>cene <strong>T</strong>okens to <strong>A</strong>daptive <strong>G</strong>aussians for joint 3D reconstruction and scene understanding.
+                </p>
+                <p>
+                  We first construct local scene tokens and establish many-to-one associations from these tokens to instance queries, enabling each token to jointly encode local appearance, 3D geometry, and instance semantics. We then introduce token consolidation under joint geometric and instance constraints, which identifies and merges spatially proximate cross-view tokens with consistent instance identities into compact unified scene tokens. Finally, we propose complexity-aware adaptive Gaussian decoding, which generates Gaussians with adaptive numbers and scale ranges for each unified scene token according to regional complexity. This design reduces primitive redundancy in simple regions while preserving sufficient representational capacity in complex regions, yielding an adaptively compact 3D Gaussian representation that jointly supports novel-view synthesis, depth estimation, and instance-level scene understanding.
+                </p>
+                <p>
+                  Extensive experiments show that, using only approximately 7% as many Gaussians as pixel-aligned joint methods (9K vs. 131K), USTAG achieves comparable or superior overall performance on joint 3D reconstruction and scene understanding. Under equal or lower Gaussian budgets, USTAG also significantly outperforms existing query-based joint methods.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <section class="section">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column is-full-width">
+            <h2 class="title is-3">Motivation</h2>
+            <div class="content has-text-justified">
+              <p>
+                Pixel-wise methods preserve local details but introduce substantial cross-view redundancy and over-allocate primitives to simple regions. Query-based methods are compact but constrained by a fixed-capacity bottleneck. USTAG consolidates redundant cross-view observations into unified scene tokens and adaptively allocates Gaussian capacity according to local complexity, yielding a compact yet high-quality representation.
+              </p>
+              <img src="./static/images/intro.png"
+                   class="interpolation-image"
+                   alt="Comparison of Gaussian generation paradigms: pixel-wise, query-based, and USTAG"
+                   style="width: 100%; height: auto; display: block; margin: 0 auto;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+        <div class="container is-max-desktop">
+          <div class="columns is-centered">
+            <div class="column is-full-width">
+              <h2 class="title is-3">Method</h2>
+              <div class="content has-text-justified">
+                <p>
+                  Overview of USTAG. Given unposed RGB images, a shared multi-view scene encoder predicts depth and camera parameters, and an instance decoder refines learnable instance queries over multi-scale features. USTAG first constructs local scene tokens that integrate multi-view appearance, predicted geometry, and instance responses. Geometry- and Instance-Constrained Scene Token Consolidation (GISTC) then merges cross-view tokens only when they are spatially proximate in 3D and consistent in instance identity, producing unified scene tokens. Finally, Complexity-Aware Adaptive Gaussian Decoding (CAGD) adapts the Gaussian count and scale range of each unified scene token to local visual complexity: flat and low-texture regions receive fewer and larger Gaussians, whereas boundaries, thin structures, and high-frequency textures receive more and smaller primitives. The shared instance queries also support language-guided 3D referring segmentation.
+                </p>
+                <img src="./static/images/method.png"
+                     class="interpolation-image"
+                     alt="Overview of the USTAG framework"
+                     style="width: 100%; height: auto; display: block; margin: 0 auto;">
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <section class="section">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column is-full-width">
+            <h2 class="title is-3">Qualitative Results</h2>
+            <div class="content has-text-justified">
+              <p>
+                Qualitative comparisons of 3D reconstruction and scene understanding results.
+                NVS: novel-view synthesis; DE: depth estimation; SS: semantic segmentation; IS: instance segmentation.
+              </p>
+              <img src="./static/images/results.png"
+                   class="interpolation-image"
+                   alt="Qualitative comparisons of novel-view synthesis, depth, semantic and instance segmentation"
+                   style="width: 100%; height: auto; display: block; margin: 0 auto;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="BibTeX">
+        <div class="container is-max-desktop content">
+          <h2 class="title">BibTeX</h2>
+          <pre><code>@inproceedings{zhang2027ustag,
+      title={From Unified Scene Tokens to Adaptive Gaussians for Compact 3D Reconstruction and Understanding},
+      author={Renhe Zhang and Jiabao Xu and Jie Sun and Lizhuang Ma and Xin Tan},
+      booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+      year={2027}
+}</code></pre>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+          <div class="columns is-centered">
+            <div class="column is-8">
+              <div class="content">
+                <p>
+                  This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+                </p>
+                <p>
+                  The website template is from <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+    </footer>
+
+</body>
+</html>
